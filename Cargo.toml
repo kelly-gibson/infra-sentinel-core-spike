@@ -1,0 +1,9 @@
+[package]
+name = "sentinel"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Spike: Sentinel-Core manifest validation + fixed-capacity topology graph. Exploratory."
+
+[dependencies]
+# Intentionally none. Fixed-capacity structures are hand-rolled against `core`.
